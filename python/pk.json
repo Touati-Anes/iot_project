@@ -1,0 +1,102 @@
+{
+    "GPP": {
+        "g": {
+            "__is_element__": true,
+            "bytes": "MTpJTHZOY09mbDJQdlgrK1pydjRuSjhvZ1ZzNWNIaGdvcjZrOVVocnVzdG5wT1YvMWE2UU15VDBjRDVGSG5rZ3FaSmhIeWt5NlhCMVhieGpEQ2ZMZHlyZ0E9"
+        },
+        "g_a": {
+            "__is_element__": true,
+            "bytes": "MTpPM3hjTUNTYUNOcTZNdzVuS0k1TUVOTVRkQTZTME93ajN3Y3NFb2FRRG8zUFZha1huUENySFY0WE9LZE9DMFRUUkZrWVp0dk1VaUE1UWhndmdobE8rd0U9"
+        },
+        "g_b": {
+            "__is_element__": true,
+            "bytes": "MTpoYzZFSUlHY1pwcGpjSVp0R29rQTJ6N0Z5TnUveVFyRGM4YTFGd3FkdFJXTllZRE1Vb2s2NVR5TUo0ai9ROFZ3R3M2RS9CK3dYT1R2ZVpCMFdxaDdCQUE9"
+        }
+    },
+    "PK": {
+        "e_alpha": {
+            "__is_element__": true,
+            "bytes": "MzpkT1BDVGdLVmRVSUFnVW02dUk0OW90TFpoT2VaQ0lobjZZWjJRUzRmb3JiNEtFYUxIaCt2OVkyVnpHcTBTeG1yc1U4ZVVxTkJTRjNXN2tJWERlbkErb2dxZWRtemttSTRFMldyeHc4a0VNaXFDSTNmYmVxM2RJYUVXL1RZTWhROVJ6MHQ3OHRCVnlmNUVTTkV4Ym4reHUyUE5CNm9rY3ZNekVCRnhoWTR0Q1E9"
+        },
+        "g_beta": {
+            "__is_element__": true,
+            "bytes": "MTpTcGd5YmthKzNiT3Yva3VsRGRSTXkrYlNCcjFuZThLQzUwZXBZTHIxUHNvUkpQOGhDb2x2WUtSRHk3V0wxdVVXaldwNGdnUjBOeDUwcXpkS21iUGxGQUE9"
+        },
+        "g_beta_inv": {
+            "__is_element__": true,
+            "bytes": "MTpXVThKQmdrUTFNT2s0K3hJWmw3SVlaOURxZ3V3VnZFTWg2VFNiKzNIVkQ4MFhOUlRJRUVLMjE4V3RrcWlQSCtsbEtCM0tISnV0dEYvdGFMeUxOcFpHd0U9"
+        }
+    },
+    "authAttrs": {
+        "ADMIN": {
+            "VK": {
+                "__is_element__": true,
+                "bytes": "MDpFNmd5TTZaZWptOFphZmpvcE4rZDRFQVRtYUk9"
+            },
+            "PK1": {
+                "__is_element__": true,
+                "bytes": "MTpqeENxQWhxb3l0aVRwQkgvV3dUWXk5QURZQkhyTEZQRU81ZHVFa0QwbHN1Y2dQbkUrcDhqZUlFVlRsbkl1aHRJbGM5WlgwWDB4amJvS1Y0bC9JVi9CQUU9"
+            },
+            "PK2": {
+                "__is_element__": true,
+                "bytes": "MTpDZGtHSGRYTGJlWHExQWFZajg1SVRSQ3RnYS90NStPTitOOUpvbHYyeHJ0Z1hWY2VBbDI2WXBxUWlFT2U3MnozT254eXFZcmpNdTJnTzV6TnpuTkdBZ0U9"
+            }
+        },
+        "MANAGER": {
+            "VK": {
+                "__is_element__": true,
+                "bytes": "MDpGVXhlMjA0N1VicHllN1hmdTFpb3BianM4MGM9"
+            },
+            "PK1": {
+                "__is_element__": true,
+                "bytes": "MTpHc1FweTNicUdQYTE2ekV6TmcvTjd1TjZ6VTdNcWVRUnAzZFN4aW1OeXNoYXpoalJCWW5IdkhYc1ZzVDBRL05QUmZ3TnpTS21uTWRQNENRSmFla2h0Z0E9"
+            },
+            "PK2": {
+                "__is_element__": true,
+                "bytes": "MTpGcmx3dUxCQkxKc09jcEVtK3hGenNORFlRcGt3MGdUQ0oyUHVuYTEvMDRjaHdkTzdvT2t5M0FjQ1hhWFBsUlc5RHpiN1BpTkpheThmWVJNSkFJNngwZ0E9"
+            }
+        },
+        "RESEARCHER": {
+            "VK": {
+                "__is_element__": true,
+                "bytes": "MDpHaXQxY0x0Y0U4UlFiWFZ5OHM3alQvNUxtQk09"
+            },
+            "PK1": {
+                "__is_element__": true,
+                "bytes": "MTpLOG9uS2dSSGNVMVZrdm9jaXZlL3NMQ3hHQ3FGdEo3WUVtOUNJOU1iaExtTWlTK01FN1EralRPRW14QUlOTkh1YURKdW9kTFVYTGhnVHA2dG1sRTlNd0E9"
+            },
+            "PK2": {
+                "__is_element__": true,
+                "bytes": "MTpia2R3OHFxU1E4YmZONitzZkZydEI2aGdoRzRyR2JmcHdSczQyL051QS9vTkpyOHdoWkcycjg1M2RXMFJTaHB6WG9XL0F5SnhSTGd5UXV1TFJUTW5KZ0U9"
+            }
+        },
+        "STAFF": {
+            "VK": {
+                "__is_element__": true,
+                "bytes": "MDpBazNNUDdIU3RkcUV4M2huNVdvY3dvK2VOZDg9"
+            },
+            "PK1": {
+                "__is_element__": true,
+                "bytes": "MTprQ09jVU1yUTJsZjJyWW9hWjlwd3U4ajhCaUNTaklpM09oUERlNlJNejlSc3pYRzZ5WW1Ed0VnclJ3bnNMZnBvNnAxOW1tSXYyTytlWmQ0TytibWtNUUE9"
+            },
+            "PK2": {
+                "__is_element__": true,
+                "bytes": "MTpvTHpqWGEvczE5UGlSeGhMWGVUWmNUQkRXa3pMQTlXczV3dklkVStHRnpCVzdhTTRuREhIWmxEQy9RM1BJUFhXTDlBWlNQQk55aEhISjVlZTZ4cVQ2Z0E9"
+            }
+        },
+        "STUDENT": {
+            "VK": {
+                "__is_element__": true,
+                "bytes": "MDplb011VjVubGo5Vy9YdFJRNkNzL05HaGVHdE09"
+            },
+            "PK1": {
+                "__is_element__": true,
+                "bytes": "MTpSS2FGQ1RjVm5TU3BrRTFRaUJ1REdUWHhGUEMyQ0JJcVZ3ZVpIemFkOFNZOXZYUy9NdmU5QlBnd0FCanR2NHN6eTFHajNVUWdhTXVZK0dMSXF6dkpVZ0U9"
+            },
+            "PK2": {
+                "__is_element__": true,
+                "bytes": "MTpFM0RhRkRwUENycjZLVlJWbFdmVFJGbENlcks5SGJueXNKU0llREhzZFp2K05WbzF3UGRvV3NmWkthVWRYYjN2eE9odWpVTDJnaS9PYW9QVEd3MGVqZ0E9"
+            }
+        }
+    }
+}

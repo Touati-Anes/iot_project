@@ -1,0 +1,16 @@
+{
+    "SK": {
+        "alpha": {
+            "__is_element__": true,
+            "bytes": "MDpYRUs4YitHV29yd1UzN0VpRGxOdDZHNkN2R1E9"
+        },
+        "beta": {
+            "__is_element__": true,
+            "bytes": "MDpkRkx5OHpTZnl1UWZab0NSMEYyV1ViZlE4OGM9"
+        },
+        "gamma": {
+            "__is_element__": true,
+            "bytes": "MDpTZmJoMU9CVXY1WGRqUm1zdjN4ZzVpTEExcTQ9"
+        }
+    }
+}
